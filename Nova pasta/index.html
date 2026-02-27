@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="estilo.css">
+    <title>escrevi um trem aqui?</title>
+</head>
+<body>
+
+    <div class="container">
+        <h1>quer ver o que está escrito? </h1>
+        <a href="aceitou.html"><button id="sim" onclick="aceitou()">Aceito</button></a>
+    </div>
+
+    <button id="nao" onmouseover="mudarLugar()">Não quero</button>
+
+    <script>
+        function mudarLugar() {
+            const botao = document.getElementById("nao");
+            const largura = window.innerWidth - botao.offsetWidth;
+            const altura = window.innerHeight - botao.offsetHeight;
+
+            const x = Math.random() * largura;
+            const y = Math.random() * altura;
+
+            botao.style.left = x + "px";
+            botao.style.top = y + "px";
+        }
+
+    </script>
+
+</body>
+</html>
